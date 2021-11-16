@@ -36,3 +36,5 @@ KCT0006761 데이터의 phase_kr값이 "해당사항 없음"으로 변경된 것
 ![image](https://user-images.githubusercontent.com/43634786/142030917-0f19a20b-e889-44b4-80f8-4ebf520dfe73.png)
 ![image](https://user-images.githubusercontent.com/43634786/142031010-f1427f34-b220-4f2c-b1ad-2998a7fc2043.png)
 KCT0006761 데이터가 두 번 중복되지 않고, 마지막에 갱신된 데이터로 저장된 것을 확인할 수 있다. 
+
+결과로 생성된 db파일은 루트폴더의`sample.db`입니다. 
